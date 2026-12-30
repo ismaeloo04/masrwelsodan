@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>سوبر ماركت مصر والسودان</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="اطلب دليفري على واتساب، واعرف مكاننا، وتابعنا على انستجرام وفيسبوك.">
+<meta name="theme-color" content="#0a5a35">
+<meta property="og:title" content="سوبر ماركت مصر والسودان">
+<meta property="og:description" content="أكثر من مجرد ماركت، دايمًا أقرب ليك">
+<meta property="og:image" content="https://ismaeloo04.github.io/masrwelsodan/share.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/alexandria-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alexandria;font-weight:500;font-display:swap;src:url(fonts/alexandria-Medium.woff2) format("woff2")}
+@font-face{font-family:Alexandria;font-weight:700;font-display:swap;src:url(fonts/alexandria-Bold.woff2) format("woff2")}
+:root{color-scheme:light;--green:#0a5a35;--deep:#084c2c;--dark:#0f381c;--sun:#f9b917;--mist:#f0f1f1}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{background:#fff;-webkit-text-size-adjust:100%}
+body{color:var(--dark);font:500 16px/1.5 Alexandria,Tahoma,sans-serif;min-height:100svh;display:flex;flex-direction:column;overflow-x:clip}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+svg,img{display:block}
+bdi{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.wrap{width:min(100%,480px);margin-inline:auto;padding-inline:20px;position:relative}
+
+/* الحلقات المقصوصة من ضهر الكارت */
+.rings{position:absolute;inset:0;width:100%;height:100%;fill:none}
+header{position:relative;overflow:hidden;background:var(--green);padding:max(20px,env(safe-area-inset-top)) 0 112px}
+header .rings{stroke:var(--deep);stroke-width:34}
+.logo{width:clamp(126px,37vw,176px);height:auto;margin:0 auto 14px}
+.name{width:min(62%,240px);height:auto;margin:0 auto 10px}
+.tag{width:min(70%,264px);height:auto;margin:0 auto}
+
+main{position:relative;flex:1;background:#fff}
+main .rings{stroke:var(--mist);stroke-width:34}
+
+/* شريط التوصيل الغامق خارج عن حدود اللوحة، زي الكارت */
+.delivery{display:grid;grid-template-columns:1fr 122px;align-items:center;gap:4px 12px;margin:-92px 0 14px;margin-inline-end:-20px;padding:22px 20px 20px;background:var(--dark);color:#fff;border-radius:0 34px 34px 0;transition:background .15s}
+.delivery:active{background:#0b2b15}
+.delivery h1{font-size:26px;line-height:1.25;font-weight:700}
+.delivery .num{font-size:19px;font-weight:700;margin-top:2px}
+.num i{font-style:normal;color:var(--sun)}
+.delivery img{width:122px;height:auto}
+.go{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;margin-top:14px;border-radius:16px;background:var(--sun);color:var(--dark);font-size:18px;font-weight:700}
+.go svg{width:26px;height:26px}
+
+.row{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1.5px solid #dfe5e1}
+.row>svg:first-child{flex:none;width:46px;height:46px;padding:11px;border-radius:50%;background:var(--green);color:#fff}
+.row b{display:block;font-size:17px;line-height:1.35}
+.row span{flex:1}
+.row small{font-size:14.5px;color:#3f5a49}
+.row small bdi{font-weight:700}
+.row .chev{flex:none;width:20px;height:20px;color:var(--green)}
+.row:active b{color:var(--green)}
+
+.social{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-block:20px max(30px,env(safe-area-inset-bottom))}
+.social a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;border-radius:18px;background:var(--green);color:#fff;font-weight:700;transition:background .15s}
+.social a:active{background:var(--dark)}
+.social svg{width:26px;height:26px}
+@media(hover:hover){.delivery:hover .go{background:#ffc93a}.social a:hover{background:var(--dark)}.row:hover b{color:var(--green)}}
+@media(min-width:560px){.delivery{margin-inline-end:-44px;padding-inline-end:44px;border-radius:0 34px 34px 34px}}
+@media(max-width:345px){.delivery{grid-template-columns:1fr 92px}.delivery img{width:92px}.delivery h1{font-size:22px}.delivery .num{font-size:17px}}
+</style>
+</head>
+<body>
+
+<header>
+  <svg class="rings" aria-hidden="true"><circle cx="2%" cy="30%" r="104"/><circle cx="98%" cy="8%" r="112"/><circle cx="88%" cy="88%" r="86"/><circle cx="24%" cy="108%" r="98"/></svg>
+  <div class="wrap">
+    <img class="logo" src="logo.svg" width="382" height="382" alt="لوجو سوبر ماركت مصر والسودان">
+    <img class="name" src="name.svg" width="476" height="146" alt="سوبر ماركت مصر والسودان">
+    <img class="tag" src="tagline.svg" width="420" height="56" alt="أكثر من مجرد ماركت، دايمًا أقرب ليك">
+  </div>
+</header>
+
+<main>
+  <svg class="rings" aria-hidden="true"><circle cx="100%" cy="46%" r="92"/><circle cx="4%" cy="92%" r="104"/></svg>
+  <div class="wrap">
+
+    <a class="delivery" id="delivery" href="https://wa.me/201102603328?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AF%D9%84%D9%8A%D9%81%D8%B1%D9%8A">
+      <div>
+        <h1>اطلب دليفري</h1>
+        <bdi class="num">011 <i>0260</i> 3328</bdi>
+      </div>
+      <img src="scooter.svg" width="166" height="130" alt="">
+      <div class="go">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path id="wa" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        ابعت طلبك على واتساب
+      </div>
+    </a>
+
+    <a class="row" id="location" href="https://maps.google.com/?cid=18118658322898485049">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a8.5 8.5 0 0 0-8.5 8.5C3.500 15.600 12 23 12 23s8.500-7.400 8.500-13.500A8.500 8.500 0 0 0 12 1Zm0 5.300a3.200 3.200 0 1 1 0 6.400 3.200 3.200 0 0 1 0-6.400Z"/></svg>
+      <span><b>مكاننا على الخريطة</b><small id="address">شارع ناصر، أمام الضرائب، سمالوط</small></span>
+      <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.500 4 6.500 10l6 6"/></svg>
+    </a>
+
+    <a class="row" id="complaints" href="https://wa.me/201055229965?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B4%D9%83%D9%88%D9%89%20%D8%A3%D9%88%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%3A%20">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>
+      <span><b>الشكاوى والاقتراحات</b><small><bdi class="num">010 5522 9965</bdi> واتساب</small></span>
+      <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.500 4 6.500 10l6 6"/></svg>
+    </a>
+
+    <div class="social">
+      <a id="instagram" href="https://www.instagram.com/masrwelsodan11">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.100" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.700"/><circle cx="17.600" cy="6.400" r="1.300" fill="currentColor" stroke="none"/></svg>
+        انستجرام
+      </a>
+      <a id="facebook" href="https://www.facebook.com/profile.php?id=61594319465550">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.990 4.388 10.954 10.125 11.854v-8.385H7.078v-3.470h3.047V9.430c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.830c-1.491 0-1.956.925-1.956 1.874v2.250h3.328l-.532 3.470h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        فيسبوك
+      </a>
+    </div>
+  </div>
+</main>
+
+<script src="links.js"></script>
+<script>
+// اللينكات اللي فوق نسخة احتياطية لو links.js فيه غلطة؛ التعديل بيتعمل في links.js بس.
+{
+  const L = window.LINKS || {}, $ = id => document.getElementById(id);
+  const hello = {delivery: 'السلام عليكم، عايز أطلب دليفري', complaints: 'عندي شكوى أو اقتراح: '};
+  for (const id of ['delivery', 'complaints']) {
+    const n = String(L[id] || '').replace(/\D/g, '').replace(/^(00)?20(?=1)/, '0');
+    if (!/^01\d{9}$/.test(n)) continue;
+    $(id).href = 'https://wa.me/2' + n + '?text=' + encodeURIComponent(hello[id]);
+    const mid = document.createElement(id === 'delivery' ? 'i' : 'span');
+    mid.textContent = n.slice(3, 7);
+    $(id).querySelector('.num').replaceChildren(n.slice(0, 3) + ' ', mid, ' ' + n.slice(7));
+  }
+  for (const id of ['instagram', 'facebook', 'location'])
+    if (/^https:\/\//.test(L[id] || '')) $(id).href = L[id];
+  if (L.address) $('address').textContent = L.address;
+}
+</script>
+</body>
+</html>
